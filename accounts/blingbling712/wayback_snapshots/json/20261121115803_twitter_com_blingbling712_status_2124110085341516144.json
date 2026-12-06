@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2124110085341516144",
+    "created_at": "2026-11-21T11:58:03.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:58:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124110085341516144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1314022492483264512",
+          "start": 3,
+          "username": "JankaKluge"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124110085341516144",
+    "lang": "de",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5168
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123840670825652609",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @JankaKluge: Alle Namen der getöteten trans und nicht-binären Menschen wurde vorgelesen.\nJedes Licht ein Name.\nRuht in Frieden, trans od…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2123840622427594752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXllyyNXYAAaGU0.jpg",
+        "width": 3072
+      },
+      {
+        "duration_ms": 6107,
+        "height": 1920,
+        "media_key": "13_2123840640811180032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123840640811180032/img/_0hFNr6ZxeqVdNbr.jpg",
+        "public_metrics": {
+          "view_count": 76834
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123840640811180032/pl/YV6Um3HwusLh0ryM.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123840640811180032/vid/avc1/480x852/u9G64eHljZdncUwG.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123840640811180032/vid/avc1/320x568/0Ts3oTFX0elUu2sE.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123840640811180032/vid/avc1/1080x1920/3TSQycKHGC9OXpw9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123840640811180032/vid/avc1/720x1280/_ENwqCgu3x3QFsWB.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2124110085341516144",
+        "created_at": "2026-11-21T11:58:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:58:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124110085341516144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1314022492483264512",
+              "start": 3,
+              "username": "JankaKluge"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124110085341516144",
+        "lang": "de",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5168
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123840670825652609",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @JankaKluge: Alle Namen der getöteten trans und nicht-binären Menschen wurde vorgelesen.\nJedes Licht ein Name.\nRuht in Frieden, trans od…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123840622427594752",
+            "13_2123840640811180032"
+          ]
+        },
+        "author_id": "1314022492483264512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123840670825652609",
+        "created_at": "2026-11-20T18:07:29.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123840670825652609"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AHysnApzIC",
+              "end": 187,
+              "expanded_url": "https://x.com/JankaKluge/status/2123840670825652609/video/1",
+              "media_key": "3_2123840622427594752",
+              "start": 164,
+              "url": "https://t.co/AHysnApzIC"
+            },
+            {
+              "display_url": "pic.x.com/AHysnApzIC",
+              "end": 187,
+              "expanded_url": "https://x.com/JankaKluge/status/2123840670825652609/video/2",
+              "media_key": "13_2123840640811180032",
+              "start": 164,
+              "url": "https://t.co/AHysnApzIC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123840670825652609",
+        "lang": "de",
+        "media_metadata": [
+          {
+            "media_key": "3_2123840622427594752"
+          },
+          {
+            "media_key": "13_2123840640811180032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 899,
+          "impression_count": 135372,
+          "like_count": 27351,
+          "quote_count": 39,
+          "reply_count": 3,
+          "retweet_count": 5168
+        },
+        "reply_settings": "following",
+        "text": "Alle Namen der getöteten trans und nicht-binären Menschen wurde vorgelesen.\nJedes Licht ein Name.\nRuht in Frieden, trans oder nicht-binär sein ist kein Verbrechen. https://t.co/AHysnApzIC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2124110085341516144",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1260,
+          "following_count": 672,
+          "like_count": 21293,
+          "listed_count": 2,
+          "media_count": 70,
+          "tweet_count": 2465
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-08T01:59:25.000Z",
+        "description": "Journalistin und Antifaschistin als Lebenseinstellung. Seit über 30 Jahren schreibe ich über rechte Umtriebe und Nazistrukturen,\nLSBTIQ Aktivistin, privat hier.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "janka-kluge.de",
+                "end": 23,
+                "expanded_url": "https://janka-kluge.de/",
+                "start": 0,
+                "url": "https://t.co/3KP9FjjJEX"
+              }
+            ]
+          }
+        },
+        "id": "1314022492483264512",
+        "is_identity_verified": false,
+        "location": "Stuttgart, Germany",
+        "most_recent_tweet_id": "2124083653005197691",
+        "name": "Janka Kluge",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1314022492483264512/1758434505",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1929155766629351425/znPqwMCG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5825,
+          "following_count": 1642,
+          "like_count": 166432,
+          "listed_count": 84,
+          "media_count": 3381,
+          "tweet_count": 110678
+        },
+        "url": "https://t.co/3KP9FjjJEX",
+        "username": "JankaKluge",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

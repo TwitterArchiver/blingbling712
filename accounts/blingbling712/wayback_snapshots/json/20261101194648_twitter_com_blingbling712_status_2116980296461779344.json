@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116980292603019264"
+      ]
+    },
+    "author_id": "2024210421373444096",
+    "conversation_id": "2116980296461779344",
+    "created_at": "2026-11-01T19:46:48.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T20:46:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116980296461779344"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/sFD1Y6In4T",
+          "end": 34,
+          "expanded_url": "https://x.com/blingbling712/status/2116980296461779344/photo/1",
+          "media_key": "3_2116980292603019264",
+          "start": 11,
+          "url": "https://t.co/sFD1Y6In4T"
+        },
+        {
+          "display_url": "x.com/jusakuyulime/s…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/jusakuyulime/status/2116835520533926221",
+          "start": 35,
+          "url": "https://t.co/S70G3Qfz9b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116980296461779344",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116980292603019264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116835520533926221",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "女朋友牛子好小怎么办 https://t.co/sFD1Y6In4T https://t.co/S70G3Qfz9b"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1576,
+        "media_key": "3_2116980292603019264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWEGXCEbAAAd3nR.jpg",
+        "width": 1482
+      },
+      {
+        "height": 1576,
+        "media_key": "3_2116835513361694720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWCCrxXbAAAYNjS.jpg",
+        "width": 1482
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116980292603019264"
+          ]
+        },
+        "author_id": "2024210421373444096",
+        "conversation_id": "2116980296461779344",
+        "created_at": "2026-11-01T19:46:48.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:46:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116980296461779344"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sFD1Y6In4T",
+              "end": 34,
+              "expanded_url": "https://x.com/blingbling712/status/2116980296461779344/photo/1",
+              "media_key": "3_2116980292603019264",
+              "start": 11,
+              "url": "https://t.co/sFD1Y6In4T"
+            },
+            {
+              "display_url": "x.com/jusakuyulime/s…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/jusakuyulime/status/2116835520533926221",
+              "start": 35,
+              "url": "https://t.co/S70G3Qfz9b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116980296461779344",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116980292603019264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116835520533926221",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "女朋友牛子好小怎么办 https://t.co/sFD1Y6In4T https://t.co/S70G3Qfz9b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116835513361694720"
+          ]
+        },
+        "author_id": "1954601674083053569",
+        "conversation_id": "2116835520533926221",
+        "created_at": "2026-11-01T10:11:31.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116835520533926221"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Cv1cNRGQ3n",
+              "end": 34,
+              "expanded_url": "https://x.com/JuSakuyuLime/status/2116835520533926221/photo/1",
+              "media_key": "3_2116835513361694720",
+              "start": 11,
+              "url": "https://t.co/Cv1cNRGQ3n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116835520533926221",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116835513361694720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 5799,
+          "like_count": 182,
+          "quote_count": 2,
+          "reply_count": 21,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "女朋友牛子好小怎么办 https://t.co/Cv1cNRGQ3n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2116980296461779344",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1199,
+          "following_count": 635,
+          "like_count": 20181,
+          "listed_count": 2,
+          "media_count": 65,
+          "tweet_count": 2354
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T17:52:21.000Z",
+        "description": "棱鏡閾限，光影策踵。\nAntipathy World🌏\n光影‖生活‖趣聞‖新思\n攝影專業在讀/琦鏡光影綜合體現主理人\n同位体@SakiYuringOL（互fo only）\n琦鏡官推@SakiPrismOnline\n最喜欢的姐姐@kujirarara_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 62,
+                "username": "SakiYuringOL"
+              },
+              {
+                "end": 106,
+                "start": 90,
+                "username": "SakiPrismOnline"
+              },
+              {
+                "end": 125,
+                "start": 113,
+                "username": "kujirarara_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2078453471729303811/0GDHO7B6kp",
+                "start": 0,
+                "url": "https://t.co/1QxVED8BHb"
+              }
+            ]
+          }
+        },
+        "id": "1954601674083053569",
+        "is_identity_verified": false,
+        "location": "偽物實驗室",
+        "most_recent_tweet_id": "2116917992839856618",
+        "name": "雎咲 柚檸",
+        "pinned_tweet_id": "2102786045423276506",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954601674083053569/1792149702",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101309197048860672/-gx1D6IJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 753,
+          "following_count": 2239,
+          "like_count": 5281,
+          "listed_count": 0,
+          "media_count": 450,
+          "tweet_count": 2589
+        },
+        "url": "https://t.co/1QxVED8BHb",
+        "username": "JuSakuyuLime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

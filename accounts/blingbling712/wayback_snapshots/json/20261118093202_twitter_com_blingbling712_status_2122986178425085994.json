@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2122621090434585005",
+    "created_at": "2026-11-18T09:32:02.000Z",
+    "display_text_range": [
+      19,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:32:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122986178425085994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1116381331473063936",
+          "start": 0,
+          "username": "lamhorx"
+        },
+        {
+          "end": 18,
+          "id": "2095425512508420096",
+          "start": 9,
+          "username": "nylttp5z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122986178425085994",
+    "in_reply_to_user_id": "1116381331473063936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122621090434585005",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lamhorx @nylttp5z 没绷住孤注一掷大失败了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2042,
+        "media_key": "3_2122621082268225536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUQoNFaUAAVkYx.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2122621090434585005",
+        "created_at": "2026-11-18T09:32:02.000Z",
+        "display_text_range": [
+          19,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:32:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122986178425085994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1116381331473063936",
+              "start": 0,
+              "username": "lamhorx"
+            },
+            {
+              "end": 18,
+              "id": "2095425512508420096",
+              "start": 9,
+              "username": "nylttp5z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122986178425085994",
+        "in_reply_to_user_id": "1116381331473063936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122621090434585005",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lamhorx @nylttp5z 没绷住孤注一掷大失败了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122621082268225536"
+          ]
+        },
+        "author_id": "1116381331473063936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122621090434585005",
+        "created_at": "2026-11-17T09:21:19.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:21:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122621090434585005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q1ihlW4FiS",
+              "end": 31,
+              "expanded_url": "https://x.com/lamhorx/status/2122621090434585005/photo/1",
+              "media_key": "3_2122621082268225536",
+              "start": 8,
+              "url": "https://t.co/Q1ihlW4FiS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122621090434585005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122621082268225536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 32236,
+          "like_count": 233,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "人生也大失败了 https://t.co/Q1ihlW4FiS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2122986178425085994",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1261,
+          "following_count": 662,
+          "like_count": 21175,
+          "listed_count": 2,
+          "media_count": 69,
+          "tweet_count": 2446
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-11T16:43:45.000Z",
+        "description": "如果我手上没有剑，我就无法保护你\n\n如果我一直握着剑，我就无法抱紧你",
+        "id": "1116381331473063936",
+        "is_identity_verified": false,
+        "location": "liverpool",
+        "most_recent_tweet_id": "2122984925989376415",
+        "name": "Lam.exe",
+        "pinned_tweet_id": "2107033480949625164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1116381331473063936/1793173906",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1116381740086415360/Hhk_1VDV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5770,
+          "following_count": 5330,
+          "like_count": 58952,
+          "listed_count": 10,
+          "media_count": 739,
+          "tweet_count": 43626
+        },
+        "url": "",
+        "username": "lamhorx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T08:21:30.000Z",
+        "description": "20+｜希望路过的你能幸福☆\n不喜欢性别论 / 多体 / 中性恋 / 人类\n大丈夫だよ、もう誰も彼も傷つけたりだなんてねしないから\n僕   ケーキも大好き、君も大好き\n老婆 @hitotsuutsusemi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 103,
+                "start": 87,
+                "username": "hitotsuutsusemi"
+              }
+            ]
+          }
+        },
+        "id": "2095425512508420096",
+        "is_identity_verified": false,
+        "location": "大阪",
+        "most_recent_tweet_id": "2122966998556512584",
+        "name": "黒野",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095425512508420096/1788611221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111105346316156929/GHGRvxcw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 302,
+          "following_count": 10,
+          "like_count": 2382,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 1083
+        },
+        "url": "",
+        "username": "nylttp5z",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

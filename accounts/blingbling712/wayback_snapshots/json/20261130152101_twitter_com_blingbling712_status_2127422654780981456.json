@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2127341882938401271",
+    "created_at": "2026-11-30T15:21:01.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:21:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127422654780981456"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1889873349679210496",
+          "start": 0,
+          "username": "KUMOCOOM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127422654780981456",
+    "in_reply_to_user_id": "1889873349679210496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127341882938401271",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KUMOCOOM 这是真想要😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2127334870255095808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXPyxvbUAAh4qI.jpg",
+        "width": 3024
+      },
+      {
+        "height": 1406,
+        "media_key": "3_2127335259260014593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXQJa5bUAEDk1r.jpg",
+        "width": 1406
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2127341882938401271",
+        "created_at": "2026-11-30T15:21:01.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:21:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127422654780981456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1889873349679210496",
+              "start": 0,
+              "username": "KUMOCOOM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127422654780981456",
+        "in_reply_to_user_id": "1889873349679210496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127341882938401271",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KUMOCOOM 这是真想要😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127334870255095808",
+            "3_2127335259260014593"
+          ]
+        },
+        "author_id": "1889873349679210496",
+        "conversation_id": "2127341882938401271",
+        "created_at": "2026-11-30T10:00:03.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127341882938401271"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 24,
+              "tag": "kumocoom"
+            },
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "库沫库姆"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hBSWu6WBZg",
+              "end": 63,
+              "expanded_url": "https://x.com/KUMOCOOM/status/2127341882938401271/photo/1",
+              "media_key": "3_2127334870255095808",
+              "start": 40,
+              "url": "https://t.co/hBSWu6WBZg"
+            },
+            {
+              "display_url": "pic.x.com/hBSWu6WBZg",
+              "end": 63,
+              "expanded_url": "https://x.com/KUMOCOOM/status/2127341882938401271/photo/2",
+              "media_key": "3_2127335259260014593",
+              "start": 40,
+              "url": "https://t.co/hBSWu6WBZg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127341882938401271",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127334870255095808"
+          },
+          {
+            "media_key": "3_2127335259260014593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 3612,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "让我们欢迎星云马⭐XL\n\n闪亮登场！已上架！\n\n#kumocoom\n#库沫库姆 https://t.co/hBSWu6WBZg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2127422654780981456",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1297,
+          "following_count": 681,
+          "like_count": 21620,
+          "listed_count": 2,
+          "media_count": 70,
+          "tweet_count": 2505
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-13T03:05:11.000Z",
+        "description": "🔞来自中国的原创成人玩具品牌\n100%铂金硅胶/纯手工制作/全球配送/专注可爱风格💖\n\n‌🔞 ORIGINAL CHINESE ADULT TOY BRAND‌\n100% Platinum-Grade Silicone/ Worldwide Shipping",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kumocoom.com",
+                "end": 23,
+                "expanded_url": "https://kumocoom.com/",
+                "start": 0,
+                "url": "https://t.co/usMC9lhMC1"
+              }
+            ]
+          }
+        },
+        "id": "1889873349679210496",
+        "is_identity_verified": false,
+        "location": "🍑：KUMOCOOM库沫库姆",
+        "most_recent_tweet_id": "2127341882938401271",
+        "name": "KUMO COOM 库沫库姆",
+        "pinned_tweet_id": "2127341882938401271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1889873349679210496/1739416167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1889879821909639168/4hbtAQlt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25903,
+          "following_count": 84,
+          "like_count": 564,
+          "listed_count": 57,
+          "media_count": 376,
+          "tweet_count": 1518
+        },
+        "url": "https://t.co/usMC9lhMC1",
+        "username": "KUMOCOOM",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

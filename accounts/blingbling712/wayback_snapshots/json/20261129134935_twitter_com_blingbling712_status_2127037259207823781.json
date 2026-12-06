@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2127036165169819651",
+    "created_at": "2026-11-29T13:49:35.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T14:49:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127037259207823781"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "164224930",
+          "start": 0,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127037259207823781",
+    "in_reply_to_user_id": "164224930",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127036165169819651",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MinakoOikawa 阿门"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2127036165169819651",
+        "created_at": "2026-11-29T13:49:35.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:49:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127037259207823781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "164224930",
+              "start": 0,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127037259207823781",
+        "in_reply_to_user_id": "164224930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127036165169819651",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinakoOikawa 阿门"
+      },
+      {
+        "article": {
+          "cover_media": "3_2127036151953588224",
+          "plain_text": "完成账号转生了呢 ...www\n最近的一些体验。。。其实我觉得换任何其它人。。。可能经历如此规模的网络暴力。。。早就顶不住死去了。。。\n但我有足够多的精神支柱。。我有的时候感觉网暴杀人。。可能就是一瞬间的事情。。\n一瞬间没抗住。。就没抗住过去了。。冲动。。\n\n\n比如被 kiwi farm 害死的姐妹。。。near。。。\nNear是一名天才程序员，她开发出了世界上最准确还原任天堂SFC（SNES）游戏主机的模拟器Bsnes，对这款90年代初期风靡全世界的游戏机做了最极致的还原，不管是硬件、游戏写入还是画面，呈现都达到了完美仿真。而 kiwi farms 这个网站臭名昭著，是美国一个聚集了网暴者的论坛，网站的用户持之以恒地寻找他们称之为「lolcows」的猎物，其实就是精神敏感、内心脆弱的人，并作为长期目标，有组织地羞辱、骚扰....\n。。。。。\n\n当然也绝对不仅仅只有她一个。。。。岛娘也不会是最后一个。。。\n\n。。。新的身体。。。目前还在。。逐步的。。适应中。。。接下来。。会重建。。神域所。。（发表告示。。）和告解室。。\n。（聆听信徒的忏悔。。。解答困惑。。。提供建议。。。）。。\n\n我还需要一段时间的休息。。。。\n上个身体被封印之后。。。也让我稍微冷静了一下。。。\n这段时间。。。我最大的愧疚。。。就是牵扯进了太多无关的人。。。让很多纯良善良的孩子。。和我一样陷入抑郁的情绪。。\n。。。虽然这不是我的本意。。。。那么就借由此次转生。。。平息这场闹剧吧。。。。。\n\n阿门。。。",
+          "preview_text": "完成账号转生了呢 ...www\n最近的一些体验。。。其实我觉得换任何其它人。。。可能经历如此规模的网络暴力。。。早就顶不住死去了。。。",
+          "title": "女神转生"
+        },
+        "attachments": {},
+        "author_id": "164224930",
+        "conversation_id": "2127036165169819651",
+        "created_at": "2026-11-29T13:45:14.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T14:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127036165169819651"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2127…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2127035993396260864",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2127035993396260864",
+              "url": "https://t.co/lg1Sd3CwMJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127036165169819651",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 673,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/lg1Sd3CwMJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2127037259207823781",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1296,
+          "following_count": 679,
+          "like_count": 21570,
+          "listed_count": 2,
+          "media_count": 70,
+          "tweet_count": 2503
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "女神代行 / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 17,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2127036165169819651",
+        "name": "柯蕾特・アナスタシア",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127036615298371584/TVk9r9S1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35964,
+          "following_count": 6597,
+          "like_count": 101554,
+          "listed_count": 166,
+          "media_count": 2939,
+          "tweet_count": 71390
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2122880888543535460",
+    "created_at": "2026-11-18T09:21:55.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T10:21:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122983631774003553"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1651543965752258561",
+          "start": 0,
+          "username": "Arizona_Noshiro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122983631774003553",
+    "in_reply_to_user_id": "1651543965752258561",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122880888543535460",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Arizona_Noshiro 如此好看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122880885372661760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXX86vEasAAu4s2.jpg",
+        "width": 847
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122880885355900928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXX86vAa8AA8D0Q.jpg",
+        "width": 902
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2122880888543535460",
+        "created_at": "2026-11-18T09:21:55.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:21:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122983631774003553"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1651543965752258561",
+              "start": 0,
+              "username": "Arizona_Noshiro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122983631774003553",
+        "in_reply_to_user_id": "1651543965752258561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122880888543535460",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Arizona_Noshiro 如此好看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122880885372661760",
+            "3_2122880885355900928"
+          ]
+        },
+        "author_id": "1651543965752258561",
+        "conversation_id": "2122880888543535460",
+        "created_at": "2026-11-18T02:33:39.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:33:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122880888543535460"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jxMp2VGV7n",
+              "end": 50,
+              "expanded_url": "https://x.com/Arizona_Noshiro/status/2122880888543535460/photo/1",
+              "media_key": "3_2122880885372661760",
+              "start": 27,
+              "url": "https://t.co/jxMp2VGV7n"
+            },
+            {
+              "display_url": "pic.x.com/jxMp2VGV7n",
+              "end": 50,
+              "expanded_url": "https://x.com/Arizona_Noshiro/status/2122880888543535460/photo/2",
+              "media_key": "3_2122880885355900928",
+              "start": 27,
+              "url": "https://t.co/jxMp2VGV7n"
+            },
+            {
+              "display_url": "x.com/ted_yeet/statu…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/ted_yeet/status/2122310842519851192",
+              "start": 51,
+              "url": "https://t.co/DEG0Z9NmhY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122880888543535460",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122880885372661760"
+          },
+          {
+            "media_key": "3_2122880885355900928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 3908,
+          "like_count": 180,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122310842519851192",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "避雷一下华盛顿大学，我们家好端端的儿子变成这个样子了 https://t.co/jxMp2VGV7n https://t.co/DEG0Z9NmhY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2122983631774003553",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1261,
+          "following_count": 662,
+          "like_count": 21158,
+          "listed_count": 2,
+          "media_count": 69,
+          "tweet_count": 2443
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-27T11:09:11.000Z",
+        "description": "可以叫我语儿/Soyo｜🏳️‍⚧️｜les｜PhD Student｜写代码&玩车｜男的勿扰｜私信概率掉落小号（虽然啥也不发）",
+        "id": "1651543965752258561",
+        "is_identity_verified": false,
+        "location": "Seattle, WA",
+        "most_recent_tweet_id": "2122947911248232865",
+        "name": "Noshiro_Soyo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1651543965752258561/1760042842",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057983744548761600/2CIw1JYa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5307,
+          "following_count": 3876,
+          "like_count": 18055,
+          "listed_count": 20,
+          "media_count": 167,
+          "tweet_count": 4674
+        },
+        "url": "",
+        "username": "Arizona_Noshiro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

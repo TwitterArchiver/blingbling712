@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2114124726994124925",
+    "created_at": "2026-10-26T00:48:23.000Z",
+    "display_text_range": [
+      26,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T01:48:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114519474204250429"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3318278592",
+          "start": 0,
+          "username": "BigglesworthX"
+        },
+        {
+          "end": 25,
+          "id": "1608684841729667073",
+          "start": 15,
+          "username": "tongzikin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114519474204250429",
+    "in_reply_to_user_id": "3318278592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114482671602806834",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BigglesworthX @tongzikin 来一起玩野蛮6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2114124726994124925",
+        "created_at": "2026-10-26T00:48:23.000Z",
+        "display_text_range": [
+          26,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:48:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114519474204250429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3318278592",
+              "start": 0,
+              "username": "BigglesworthX"
+            },
+            {
+              "end": 25,
+              "id": "1608684841729667073",
+              "start": 15,
+              "username": "tongzikin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114519474204250429",
+        "in_reply_to_user_id": "3318278592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114482671602806834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BigglesworthX @tongzikin 来一起玩野蛮6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3318278592",
+        "conversation_id": "2114124726994124925",
+        "created_at": "2026-10-25T22:22:08.000Z",
+        "display_text_range": [
+          26,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:22:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114482671602806834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2024210421373444096",
+              "start": 0,
+              "username": "blingbling712"
+            },
+            {
+              "end": 25,
+              "id": "1608684841729667073",
+              "start": 15,
+              "username": "tongzikin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114482671602806834",
+        "in_reply_to_user_id": "2024210421373444096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114427986283794931",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@blingbling712 @tongzikin 野蛮5和6是绝唱，7实在不好玩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2114519474204250429",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1188,
+          "following_count": 622,
+          "like_count": 19701,
+          "listed_count": 2,
+          "media_count": 63,
+          "tweet_count": 2311
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-08-18T04:24:26.000Z",
+        "description": "PhD. Founder https://t.co/5scsrpL961\nBuilding at https://t.co/1W87NskGOe\nInterested in: Multi-leg Architecture, Local Silk Wrapper; WebGrid System\nPrev: https://t.co/BWcp1JmbdW; https://t.co/DgMjTebL4m; https://t.co/3SxRxifuQC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Spider.ai",
+                "end": 36,
+                "expanded_url": "http://Spider.ai",
+                "start": 13,
+                "url": "https://t.co/5scsrpL961"
+              },
+              {
+                "display_url": "TrapDoor.app",
+                "end": 72,
+                "expanded_url": "http://TrapDoor.app",
+                "start": 49,
+                "url": "https://t.co/1W87NskGOe"
+              },
+              {
+                "display_url": "Wrap.ai",
+                "end": 176,
+                "expanded_url": "http://Wrap.ai",
+                "start": 153,
+                "url": "https://t.co/BWcp1JmbdW"
+              },
+              {
+                "display_url": "Venom.edu",
+                "end": 201,
+                "expanded_url": "http://Venom.edu",
+                "start": 178,
+                "url": "https://t.co/DgMjTebL4m"
+              },
+              {
+                "display_url": "Cobweb.io",
+                "end": 226,
+                "expanded_url": "http://Cobweb.io",
+                "start": 203,
+                "url": "https://t.co/3SxRxifuQC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wsc.nmbe.ch",
+                "end": 23,
+                "expanded_url": "https://wsc.nmbe.ch/",
+                "start": 0,
+                "url": "https://t.co/8y9HR3y9AR"
+              }
+            ]
+          }
+        },
+        "id": "3318278592",
+        "is_identity_verified": false,
+        "location": "On the Web5",
+        "most_recent_tweet_id": "2114516876214874355",
+        "name": "Hoggicosa bisexsual",
+        "pinned_tweet_id": "2038488362190020638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3318278592/1721775996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1929429379127574528/USN-Qd2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2922,
+          "following_count": 970,
+          "like_count": 3501,
+          "listed_count": 5,
+          "media_count": 1713,
+          "tweet_count": 8809
+        },
+        "url": "https://t.co/8y9HR3y9AR",
+        "username": "BigglesworthX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-30T04:42:50.000Z",
+        "description": "📪 hey@zikin.me / 🏳️‍⚧️ She|They / 臭学文科的\n🫶 好诡秘 🪭 @misaka1057 / ❄️ @mio_shirakawa / 🌸 @Miaaaaaaama / 🥭 @blingbling712\n💕 对象 @lowb_moe",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 48,
+                "username": "misaka1057"
+              },
+              {
+                "end": 79,
+                "start": 65,
+                "username": "mio_shirakawa"
+              },
+              {
+                "end": 96,
+                "start": 84,
+                "username": "Miaaaaaaama"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "blingbling712"
+              },
+              {
+                "end": 130,
+                "start": 121,
+                "username": "lowb_moe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zikin.me",
+                "end": 23,
+                "expanded_url": "https://zikin.me/",
+                "start": 0,
+                "url": "https://t.co/JbvqgRzmt4"
+              }
+            ]
+          }
+        },
+        "id": "1608684841729667073",
+        "is_identity_verified": false,
+        "location": "Edmonton / Vancouver",
+        "most_recent_tweet_id": "2114513868764721301",
+        "name": "Zikin 🍋",
+        "pinned_tweet_id": "2081796052462780489",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1608684841729667073/1675000942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080480264237842433/HA-o9WGr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 2157,
+          "like_count": 33402,
+          "listed_count": 5,
+          "media_count": 1265,
+          "tweet_count": 4723
+        },
+        "url": "https://t.co/JbvqgRzmt4",
+        "username": "tongzikin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

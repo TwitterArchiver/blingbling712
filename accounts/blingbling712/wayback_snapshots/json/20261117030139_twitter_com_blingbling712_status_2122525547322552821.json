@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2122491852326891757",
+    "created_at": "2026-11-17T03:01:39.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T04:01:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122525547322552821"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1603232668744761345",
+          "start": 0,
+          "username": "orugannokasa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122525547322552821",
+    "in_reply_to_user_id": "1603232668744761345",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122491852326891757",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@orugannokasa 哇怎么那么好看😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2122491766582751232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbBCnbMAAZVe5.jpg",
+        "width": 1086
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2122491773541113856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbBcibYAAckDo.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2122491781292175360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbB5abMAAeQ_z.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1052,
+        "media_key": "3_2122491790838394880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbCc-a8AAwAd0.jpg",
+        "width": 1635
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2122491798597898240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbC54bkAAkp5l.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3205,
+        "media_key": "3_2122491806520938496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbDXZbkAA6E2y.jpg",
+        "width": 1840
+      },
+      {
+        "height": 3205,
+        "media_key": "3_2122491814284513280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbD0UaUAAuAO_.jpg",
+        "width": 1840
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2122491821603627008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbEPlbIAAY6Qa.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2122491829992189952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbEu1acAAcesi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1457,
+        "media_key": "3_2122491838892507137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbFP_agAE63Z1.jpg",
+        "width": 972
+      },
+      {
+        "height": 1378,
+        "media_key": "3_2122491846199050240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXSbFrNbgAAJ9_R.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2122491852326891757",
+        "created_at": "2026-11-17T03:01:39.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T04:01:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122525547322552821"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1603232668744761345",
+              "start": 0,
+              "username": "orugannokasa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122525547322552821",
+        "in_reply_to_user_id": "1603232668744761345",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122491852326891757",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@orugannokasa 哇怎么那么好看😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122491766582751232",
+            "3_2122491773541113856",
+            "3_2122491781292175360",
+            "3_2122491790838394880",
+            "3_2122491798597898240",
+            "3_2122491806520938496",
+            "3_2122491814284513280",
+            "3_2122491821603627008",
+            "3_2122491829992189952",
+            "3_2122491838892507137",
+            "3_2122491846199050240"
+          ]
+        },
+        "author_id": "1603232668744761345",
+        "conversation_id": "2122491852326891757",
+        "created_at": "2026-11-17T00:47:46.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122491852326891757"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/1",
+              "media_key": "3_2122491766582751232",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/2",
+              "media_key": "3_2122491773541113856",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/3",
+              "media_key": "3_2122491781292175360",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/4",
+              "media_key": "3_2122491790838394880",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/5",
+              "media_key": "3_2122491798597898240",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/6",
+              "media_key": "3_2122491806520938496",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/7",
+              "media_key": "3_2122491814284513280",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/8",
+              "media_key": "3_2122491821603627008",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/9",
+              "media_key": "3_2122491829992189952",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/10",
+              "media_key": "3_2122491838892507137",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            },
+            {
+              "display_url": "pic.x.com/0LS2ezCVn3",
+              "end": 171,
+              "expanded_url": "https://x.com/orugannokasa/status/2122491852326891757/photo/11",
+              "media_key": "3_2122491846199050240",
+              "start": 148,
+              "url": "https://t.co/0LS2ezCVn3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122491852326891757",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122491766582751232"
+          },
+          {
+            "media_key": "3_2122491773541113856"
+          },
+          {
+            "media_key": "3_2122491781292175360"
+          },
+          {
+            "media_key": "3_2122491790838394880"
+          },
+          {
+            "media_key": "3_2122491798597898240"
+          },
+          {
+            "media_key": "3_2122491806520938496"
+          },
+          {
+            "media_key": "3_2122491814284513280"
+          },
+          {
+            "media_key": "3_2122491821603627008"
+          },
+          {
+            "media_key": "3_2122491829992189952"
+          },
+          {
+            "media_key": "3_2122491838892507137"
+          },
+          {
+            "media_key": "3_2122491846199050240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 12208,
+          "like_count": 101,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "你们都是炸厕所，就我是去炸取精室\n护士一开始差点拿了测白带的试管棉签我，直到后来问我名字，婚姻，工作，禁欲天数（这个真不知道怎么回答\n前面的大叔打胶整整打了20分钟\n这取精室也是神了，看见大海报是真的萎了...\n吃糖634天测的，已经完全没了呢😋😋\n护士：谁把燕窝端上来了\n下次和对象一起进去😈 https://t.co/0LS2ezCVn3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2122525547322552821",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1252,
+          "following_count": 659,
+          "like_count": 20978,
+          "listed_count": 2,
+          "media_count": 69,
+          "tweet_count": 2422
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-15T03:38:20.000Z",
+        "description": "一只mtf，INFP，缺爱，中度抑郁xyn，偶尔割手手，但不od\n大证含糖，身高体重保密喵～\n同类无门槛w ，互fo一定一定要踢我\n最爱的脑婆：@Luna__1314520\n永远的好妹妹 @MiaoJiang080923 @WuYueMeow\n坐标无锡（居住），淮安（上学）欢迎跨女贴贴\n（已有对象，顺直勿扰）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 72,
+                "username": "Luna__1314520"
+              },
+              {
+                "end": 110,
+                "start": 94,
+                "username": "MiaoJiang080923"
+              },
+              {
+                "end": 121,
+                "start": 111,
+                "username": "WuYueMeow"
+              }
+            ]
+          }
+        },
+        "id": "1603232668744761345",
+        "is_identity_verified": false,
+        "location": "苏南",
+        "most_recent_tweet_id": "2122519001758917017",
+        "name": "🍥オルガンの傘🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1603232668744761345/1740153923",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102152810150395904/W1G5FSYA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1461,
+          "following_count": 192,
+          "like_count": 5267,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 643
+        },
+        "url": "",
+        "username": "orugannokasa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

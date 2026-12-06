@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2113340012280594636",
+    "created_at": "2026-10-22T22:44:03.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T23:44:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113401021921927484"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1506577819886784514",
+          "start": 0,
+          "username": "LuLuLuShShSh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113401021921927484",
+    "in_reply_to_user_id": "1506577819886784514",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113340012280594636",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LuLuLuShShSh 长生种变短生种😨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2113340012280594636",
+        "created_at": "2026-10-22T22:44:03.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T23:44:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113401021921927484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1506577819886784514",
+              "start": 0,
+              "username": "LuLuLuShShSh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113401021921927484",
+        "in_reply_to_user_id": "1506577819886784514",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113340012280594636",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LuLuLuShShSh 长生种变短生种😨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1506577819886784514",
+        "conversation_id": "2113340012280594636",
+        "created_at": "2026-10-22T18:41:37.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T19:41:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113340012280594636"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113340012280594636",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2067,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我装作顺男压抑了26年。明明直到硕士毕业、工作入职还能忍住，在入职培训期间gd大爆发，立即开始吃糖了。\n\n择业时原本在大厂和国企之间犹豫。想着还有几十年人生，没必要急着赚钱就选择了国企。\n\n结果从长生种变成短生种了。抑郁后，我完全没有长久活下去的欲望。不出意外的话，我会在30岁之前离开。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2113401021921927484",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1181,
+          "following_count": 622,
+          "like_count": 19581,
+          "listed_count": 2,
+          "media_count": 63,
+          "tweet_count": 2299
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-23T10:25:43.000Z",
+        "description": "2000生雄性哥布林，LGBTQ友好……本该是这样的。\n无证HRT启动：2026.07，已满26周岁的大龄天残党mtf。\n可能已经抑郁了，但没去诊断；期待世界的回响，请以一场意外的形式使我安眠。\n目前还在玩的游戏：明日方舟，赛马娘，雀魂。\n\n游戏剧情可以跳过，人生……能跳过吗？",
+        "id": "1506577819886784514",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113342407224041858",
+        "name": "LuLuLu🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1506577819886784514/1765653798",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999923087735951362/3uNl04jp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 505,
+          "following_count": 934,
+          "like_count": 8,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 272
+        },
+        "url": "",
+        "username": "LuLuLuShShSh",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024210421373444096",
+    "conversation_id": "2126360362874511655",
+    "created_at": "2026-11-28T05:15:29.000Z",
+    "display_text_range": [
+      28,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:15:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126545494566420711"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1443482942748037121",
+          "start": 0,
+          "username": "miyahanechan"
+        },
+        {
+          "end": 27,
+          "id": "2041449281677045760",
+          "start": 14,
+          "username": "Sorcerer1311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126545494566420711",
+    "in_reply_to_user_id": "1443482942748037121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126360362874511655",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miyahanechan @Sorcerer1311 感觉贴主还是挺中立的，也没有抱着猎奇心态冒昧的去问什么，也没有爆名字，全文用的都是ta，也解释了不知道“跨性别”，甚至新号第一帖。\n完全是学校的不作为，评论区可能恶意会很大吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2126360354381049856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJZefNbMAALbqO.jpg",
+        "width": 1057
+      },
+      {
+        "height": 1801,
+        "media_key": "3_2126360354397749248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJZefRaAAA4BsW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1611,
+        "media_key": "3_2126360354494267392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJZefoawAAZD9a.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2126360362874511655",
+        "created_at": "2026-11-28T05:15:29.000Z",
+        "display_text_range": [
+          28,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:15:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126545494566420711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1443482942748037121",
+              "start": 0,
+              "username": "miyahanechan"
+            },
+            {
+              "end": 27,
+              "id": "2041449281677045760",
+              "start": 14,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126545494566420711",
+        "in_reply_to_user_id": "1443482942748037121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126360362874511655",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miyahanechan @Sorcerer1311 感觉贴主还是挺中立的，也没有抱着猎奇心态冒昧的去问什么，也没有爆名字，全文用的都是ta，也解释了不知道“跨性别”，甚至新号第一帖。\n完全是学校的不作为，评论区可能恶意会很大吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126360354381049856",
+            "3_2126360354397749248",
+            "3_2126360354494267392"
+          ]
+        },
+        "author_id": "1443482942748037121",
+        "conversation_id": "2126360362874511655",
+        "created_at": "2026-11-27T16:59:51.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126360362874511655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Fh5Vs2s8x7",
+              "end": 165,
+              "expanded_url": "https://x.com/miyahanechan/status/2126360362874511655/photo/1",
+              "media_key": "3_2126360354381049856",
+              "start": 142,
+              "url": "https://t.co/Fh5Vs2s8x7"
+            },
+            {
+              "display_url": "pic.x.com/Fh5Vs2s8x7",
+              "end": 165,
+              "expanded_url": "https://x.com/miyahanechan/status/2126360362874511655/photo/2",
+              "media_key": "3_2126360354397749248",
+              "start": 142,
+              "url": "https://t.co/Fh5Vs2s8x7"
+            },
+            {
+              "display_url": "pic.x.com/Fh5Vs2s8x7",
+              "end": 165,
+              "expanded_url": "https://x.com/miyahanechan/status/2126360362874511655/photo/3",
+              "media_key": "3_2126360354494267392",
+              "start": 142,
+              "url": "https://t.co/Fh5Vs2s8x7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126360362874511655",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126360354381049856"
+          },
+          {
+            "media_key": "3_2126360354397749248"
+          },
+          {
+            "media_key": "3_2126360354494267392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "如果有人不了解中国跨性别者的真正处境\n去看看这三条小红书的评论区吧\n真的很感慨……\nftm和导员多次协调不住女寝未果\n在宿舍小心翼翼甚至还主动承担重体力劳动\n结果还是被舍友挂在xhs被几万人围观/评论/恶意揣测\n最后知道了还主动去跟舍友道歉\n多纯良的小男孩……\n他到底做错了什么呢？\n学校、导员全部缺位\n性教育和对性别认同/性取向的尊重更是一点没有\n这就是所谓的“不支持不反对”吗\n可笑……"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 209,
+          "impression_count": 160291,
+          "like_count": 1651,
+          "quote_count": 24,
+          "reply_count": 104,
+          "retweet_count": 150
+        },
+        "reply_settings": "everyone",
+        "text": "如果有人不了解中国跨性别者的真正处境\n去看看这三条小红书的评论区吧\n真的很感慨……\nftm和导员多次协调不住女寝未果\n在宿舍小心翼翼甚至还主动承担重体力劳动\n结果还是被舍友挂在xhs被几万人围观/评论/恶意揣测\n最后知道了还主动去跟舍友道歉\n多纯良的小男孩……\n他到底做错了什么呢？ https://t.co/Fh5Vs2s8x7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜hrt26.02.07｜超大只不可爱｜负面情绪｜sub｜锦依卫｜she/her \n永远且唯一的爱人 @YeChuan1123\n姐姐！@rainchngshainn\n小17！@danshuishuimu\n诡秘诡秘@tongzikin\n咕噜噜噜噜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "YeChuan1123"
+              },
+              {
+                "end": 91,
+                "start": 76,
+                "username": "rainchngshainn"
+              },
+              {
+                "end": 110,
+                "start": 96,
+                "username": "danshuishuimu"
+              },
+              {
+                "end": 125,
+                "start": 115,
+                "username": "tongzikin"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "is_identity_verified": false,
+        "location": "叶川的身边",
+        "most_recent_tweet_id": "2126545494566420711",
+        "name": "布林布林🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024210421373444096/1772925354",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1258,
+          "following_count": 679,
+          "like_count": 21480,
+          "listed_count": 2,
+          "media_count": 70,
+          "tweet_count": 2494
+        },
+        "url": "",
+        "username": "blingbling712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-30T07:48:58.000Z",
+        "description": "She/Her | 大号MtF | HRTing🍥（start at 21.8.1） | 抖S猛1铁T生科猫猫 | 欢迎扩列＆私信 | ban纯键政，黄推看xp随缘 | 接pymol绘图/组会PPT制作/药理/分子生物学/结构生物学/糖蛋白分析相关实验指导和文献精讲",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "orcid.org/0009-0003-3700…",
+                "end": 23,
+                "expanded_url": "http://orcid.org/0009-0003-3700-0290",
+                "start": 0,
+                "url": "https://t.co/lason4WEeq"
+              }
+            ]
+          }
+        },
+        "id": "1443482942748037121",
+        "is_identity_verified": false,
+        "location": "死了。",
+        "most_recent_tweet_id": "2126544594490065210",
+        "name": "みやはねちゃん",
+        "pinned_tweet_id": "1980186720663728241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1443482942748037121/1795692644",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125915104139227136/jBEDJNHb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2208,
+          "following_count": 739,
+          "like_count": 1593,
+          "listed_count": 12,
+          "media_count": 212,
+          "tweet_count": 1041
+        },
+        "url": "https://t.co/lason4WEeq",
+        "username": "miyahanechan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "06｜性别Queer｜MTF大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2126539156583223428",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2324,
+          "following_count": 1252,
+          "like_count": 4381,
+          "listed_count": 1,
+          "media_count": 849,
+          "tweet_count": 6297
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
